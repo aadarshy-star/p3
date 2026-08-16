@@ -1,0 +1,10 @@
+# This project is built with Next.js / Node.js rather than Python/Flask.
+# All dependencies are declared in package.json. Run `npm install` to install them.
+#
+# If you prefer a Python backend, an equivalent documented requirement set is:
+#   flask
+#   flask-sqlalchemy
+#   flask-login
+#   reportlab
+#   python-dotenv
+#   psycopg2-binary   (or use SQLite: sqlite3 is built-in)
